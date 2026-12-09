@@ -3,8 +3,7 @@
 Cette intégration amène dans Gladys les appareils connectés **Sure Petcare** :
 chatières et portes **SureFlap**, distributeurs **SureFeed** et fontaines
 **Felaqua**, reliés au cloud Sure Petcare par leur hub. Elle utilise le même
-compte que l'application Sure Petcare. Non officielle, sans lien avec Sure
-Petcare.
+compte que l'application Sure Petcare. Non officielle.
 
 > **Version de développement (0.1).** Réalisée d'après les clients
 > communautaires de l'API Sure Petcare (surepy, utilisé par Home Assistant,
@@ -127,6 +126,4 @@ L'e-mail et le mot de passe sont stockés par Gladys comme secret (jamais
 renvoyés au navigateur). L'intégration ne les envoie qu'à
 `app-api.production.surehub.io`, le cloud de l'application Sure Petcare, pour
 ouvrir une session ; elle garde le jeton de session et un identifiant de
-client dans son dossier `/data`. Sure Petcare, SureFlap, SureFeed et Felaqua
-sont des marques de leur propriétaire ; cette intégration est sans lien avec
-Sure Petcare.
+client dans son dossier `/data`. Sure Petcare et son logo sont des marques d'Intervet Inc. SureFlap, SureFeed et Felaqua sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Sure Petcare ni avec Intervet Inc., ni approuvée par eux.

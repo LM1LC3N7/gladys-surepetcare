@@ -3,7 +3,7 @@
 This integration brings the connected **Sure Petcare** devices into Gladys:
 **SureFlap** cat flaps and pet doors, **SureFeed** feeders and **Felaqua**
 water stations, linked to the Sure Petcare cloud by their hub. It uses the
-account of the Sure Petcare app. Unofficial, not affiliated with Sure Petcare.
+account of the Sure Petcare app. Unofficial integration.
 
 > **Development version (0.1).** Built from the community clients of the Sure
 > Petcare API (surepy, used by Home Assistant, ioBroker.sureflap) and tested
@@ -122,5 +122,4 @@ The e-mail and password are stored by Gladys as a secret (never sent back to
 the browser). The integration only sends them to
 `app-api.production.surehub.io`, the cloud of the Sure Petcare app, to open a
 session; it keeps the session token and a client id in its `/data` folder.
-Sure Petcare, SureFlap, SureFeed and Felaqua are trademarks of their owner;
-this integration is not affiliated with Sure Petcare.
+Sure Petcare and its logo are trademarks of Intervet Inc. SureFlap, SureFeed and Felaqua are trademarks of their owner. This integration is unofficial and is not affiliated with Sure Petcare or Intervet Inc., nor endorsed or sponsored by either.

@@ -7,7 +7,7 @@ Each pet inside or outside and since when, the lock mode of the flaps
 (unlocked, keep in, keep out, locked, curfew) settable from Gladys, the bowl
 weights and the last meal of the feeders, the water left in the Felaqua,
 batteries and online states, and scene triggers when a pet goes out, comes in
-or eats. Unofficial, not affiliated with Sure Petcare.
+or eats. Sure Petcare and its logo are trademarks of Intervet Inc. SureFlap, SureFeed and Felaqua are trademarks of their owner. This integration is unofficial and is not affiliated with Sure Petcare or Intervet Inc., nor endorsed or sponsored by either.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

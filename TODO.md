@@ -150,3 +150,4 @@ up to date at the end of every milestone.
   them.
 - **Repeaters (2) and programmers (5)** are skipped (surepy does the same),
   logged once.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = header of https://www.surepetcare.com/en-us (sure_petcare_logo_paw_landscape_rgb_438x171.png); terms (/en-us/terms-and-conditions) have only a general reproduction clause, no logo rule. Owner read there: Intervet Inc. (operating as MSD Animal Health). No THIRD_PARTY_NOTICES.md in this repo (not created). Cover card in the northeast corner (northwest hid the title).
